@@ -6,32 +6,32 @@ cask "biko" do
     end
   end
 
-  version "0.0.1"
+  version "0.0.2"
 
   on_macos do
     on_arm do
-      sha256 "b742062c932591ea40e002a2b0dbb944fe8dc92d6a7728301fcff5b0ceecb54b"
-      url "https://github.com/SulthanNK/biko-releases/releases/download/v#{version}/biko_#{version}_darwin_arm64.tar.gz"
+      sha256 "ef71dc1b38d85891574439a442d8545baff9f8a6e5b51b670ae0820583874753"
+      url "https://github.com/sulthannk/biko-releases/releases/download/v#{version}/biko_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3710b2a111c03abf958a4ebffa6f23632e2a7e7ca32fb7249178cef885c7b615"
-      url "https://github.com/SulthanNK/biko-releases/releases/download/v#{version}/biko_#{version}_darwin_amd64.tar.gz"
+      sha256 "7fc27daecae29a234d99e277cae72106e73a7e15288bc7605a2976a23a40119e"
+      url "https://github.com/sulthannk/biko-releases/releases/download/v#{version}/biko_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "190de513daa1dd8e8521c09a05c709e9e2b0a3c4c9101d42f2df5885f575bcbc"
-      url "https://github.com/SulthanNK/biko-releases/releases/download/v#{version}/biko_#{version}_linux_arm64.tar.gz"
+      sha256 "d983f8291c928748922aa99af3bc952e1e9c8da9656573f4f6cdc0e20f52e752"
+      url "https://github.com/sulthannk/biko-releases/releases/download/v#{version}/biko_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ef08d61200897d5b2c7e9a58e6c83730ae21f7f35f813110c3705aa2c62005ef"
-      url "https://github.com/SulthanNK/biko-releases/releases/download/v#{version}/biko_#{version}_linux_amd64.tar.gz"
+      sha256 "2184713581aae3232b2bd2db00ee9150a33b11c5549fab988b493755412f1642"
+      url "https://github.com/sulthannk/biko-releases/releases/download/v#{version}/biko_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "biko"
   desc "Local-first GitHub Actions runner for React Native & Expo"
-  homepage "https://github.com/SulthanNK/biko-releases"
+  homepage "https://biko-cli.vercel.app"
 
   livecheck do
     skip "Auto-generated on release."
